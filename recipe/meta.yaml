@@ -1,18 +1,18 @@
 {% set name = "aiocsv" %}
-{% set version = "1.4.0" %}
+{% set version = "1.4.3" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/aiocsv-{{ version }}.tar.gz
-  sha256: f3877e5ef493616a1e0c1365744bbff89184b6f84e9a70859fe319d92060079a
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/aiocsv-{{ version }}.tar.gz
+  sha256: ad528478e79631f5c04516726fb21c09523ea8ba81a6ff4e5d23a527f4f1ac0b
 
 build:
   skip: true  # [py<38]
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 1
+  number: 0
 
 requirements:
   build:
